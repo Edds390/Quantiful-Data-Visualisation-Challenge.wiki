@@ -1,6 +1,6 @@
 ## Line Graph
 ![](https://github.com/Edds390/Quantiful-Data-Visualisation-Challenge/blob/master/images/line.png)
-After examining the data, the multi-series line graph immediately sprang to mind. It was apparent that the data was multi-series time-series data, thus a line graph was most appropriate to capture potential changes in trends of any seasonality that the data may exhibit (regardless of the small time-frame of the data). Composing the series on the same graph allows for those time-series properties to be compared between multiple different products.
+After examining the data, the multi-series line graph immediately sprang to mind. It was apparent that the data was multi-series time-series data, thus a line graph was most appropriate to capture potential changes in trends,  seasonality, or cycles that the data may exhibit (regardless of the small time-frame of the given data). Composing the series on the same graph allows for those time-series properties to be compared between multiple different products.
 
 ## Stacked Area Graph
 ![](https://github.com/Edds390/Quantiful-Data-Visualisation-Challenge/blob/master/images/area.png)
